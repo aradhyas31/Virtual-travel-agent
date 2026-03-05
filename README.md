@@ -60,22 +60,7 @@ The app tries to fetch prices in this order:
    - Returns snippets and links, but **rarely includes actual prices**
    - Good for finding booking links, but not live pricing
 
-### Why You're Not Seeing Exact Prices
 
-**Web search results are limited:** Search engines return brief text snippets from pages, which don't usually contain the actual price numbers. To get real prices, you need:
-
-#### Option 1: Set Up Amadeus API (Recommended)
-
-1. Go to [developers.amadeus.com/register](https://developers.amadeus.com/register)
-2. Create a free account (no credit card needed)
-3. Create a new Self-Service app and get your API credentials (Client ID and Secret)
-4. Add them to your `.env` file:
-   ```
-   AMADEUS_CLIENT_ID=your_id_here
-   AMADEUS_CLIENT_SECRET=your_secret_here
-   AMADEUS_HOSTNAME=test
-   ```
-   **Note:** New Amadeus apps start in "test" mode. Use `AMADEUS_HOSTNAME=test`. When you move to production, change it to `AMADEUS_HOSTNAME=production`.
 5. Restart the app
 
 With Amadeus set up, you'll get:
