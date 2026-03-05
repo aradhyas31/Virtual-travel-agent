@@ -1,0 +1,9 @@
+# Use langgraph 1.x (0.x is incompatible with current langchain-core)
+python-dotenv>=1.0
+langchain>=1.2
+langchain-core>=1.2
+langchain-google-genai>=2.0
+langgraph>=1.0,<3
+streamlit>=1.28
+duckduckgo-search>=8.0
+amadeus>=8.0
